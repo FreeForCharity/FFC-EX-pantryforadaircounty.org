@@ -19,7 +19,7 @@
 
 Expires: 2027-12-31T00:00:00.000Z
 Preferred-Languages: en
-Canonical: https://freeforcharity.github.io/FFC-EX-pantryforadaircounty.org/.well-known/security.txt
-Canonical: https://freeforcharity.github.io/FFC-EX-pantryforadaircounty.org/security.txt
-Policy: https://freeforcharity.github.io/FFC-EX-pantryforadaircounty.org/vulnerability-disclosure-policy
-Acknowledgments: https://freeforcharity.github.io/FFC-EX-pantryforadaircounty.org/security-acknowledgements
+Canonical: https://pantryforadaircounty.org/.well-known/security.txt
+Canonical: https://pantryforadaircounty.org/security.txt
+Policy: https://pantryforadaircounty.org/vulnerability-disclosure-policy
+Acknowledgments: https://pantryforadaircounty.org/security-acknowledgements
