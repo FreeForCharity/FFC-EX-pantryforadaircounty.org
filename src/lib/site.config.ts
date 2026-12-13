@@ -214,7 +214,7 @@ export const siteConfig: SiteConfig = {
   keywords: ['Pantry For Adair County', 'Adair County', 'Kirksville', 'nonprofit'],
   themeColor: '#ffffff',
   vulnerabilityDisclosurePath: '/vulnerability-disclosure-policy',
-  social: [],
+  social: [{ label: '', href: '' }],
   // Listed in `pending`: IRS records for Pantry For Adair County Inc carry an
   // EIN, but the charity has not published or confirmed it.
   ein: '',
@@ -235,17 +235,7 @@ export const siteConfig: SiteConfig = {
   },
   // Footer-standard fields still awaiting the charity; each renders a visible
   // 'awaiting information' placeholder until it is filled in.
-  pending: [
-    'email',
-    'donationUrl',
-    'volunteerUrl',
-    'ein',
-    'phone',
-    'address',
-    'guidestar',
-    'social',
-    'team',
-  ],
+  pending: ['email', 'donationUrl', 'volunteerUrl', 'ein', 'phone', 'address', 'guidestar', 'team'],
   // parentOrg is intentionally unset: this template is for standalone
   // charities by default. Set it only for a genuine "a project of"
   // fiscal-sponsorship relationship.
