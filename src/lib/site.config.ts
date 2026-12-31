@@ -207,7 +207,7 @@ export const siteConfig: SiteConfig = {
     'Pantry For Adair County is a nonprofit organization serving Adair County, Missouri.',
   // No custom domain yet (public/CNAME absent), so the site is served from
   // the GitHub Pages project URL.
-  url: 'https://freeforcharity.github.io',
+  url: 'https://pantryforadaircounty.org',
   twitterHandle: '',
   // Listed in `pending`: the charity has not published a contact email.
   contactEmail: '',
